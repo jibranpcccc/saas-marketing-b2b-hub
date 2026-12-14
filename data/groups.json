@@ -1,5 +1,24 @@
 [
   {
+    "id": "b2b-saas-growth-plg-marketing-hub-reddit-18",
+    "title": "r/Notion Workspace Architects",
+    "platform": "Reddit",
+    "category": "Productivity Systems",
+    "memberCount": "340,000+ members",
+    "description": "Template sharing, formula 2.0 tutorials, GTD dashboards, and Notion database relation architecture.",
+    "joinUrl": "https://www.reddit.com/r/Notion/",
+    "tags": [
+      "notion",
+      "templates",
+      "gtd",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "b2b-saas-growth-plg-marketing-hub-reddit-17",
     "title": "r/ObsidianMD Personal Knowledge",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -967,24 +986,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "b2b-saas-growth-plg-marketing-hub-reddit-18",
-    "title": "r/Notion Workspace Architects",
-    "platform": "Reddit",
-    "category": "Productivity Systems",
-    "memberCount": "340,000+ members",
-    "description": "Template sharing, formula 2.0 tutorials, GTD dashboards, and Notion database relation architecture.",
-    "joinUrl": "https://www.reddit.com/r/Notion/",
-    "tags": [
-      "notion",
-      "templates",
-      "gtd",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "b2b-saas-growth-plg-marketing-hub-reddit-19",
