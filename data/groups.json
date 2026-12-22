@@ -1,5 +1,24 @@
 [
   {
+    "id": "b2b-saas-growth-plg-marketing-hub-discord-21",
+    "title": "Obsidian Members Discord",
+    "platform": "Discord",
+    "category": "Knowledge Management",
+    "memberCount": "95,000+ members",
+    "description": "Official community Discord server for plugin developers, theme creators, and second brain builders.",
+    "joinUrl": "https://discord.gg/obsidian",
+    "tags": [
+      "obsidian",
+      "discord",
+      "plugins",
+      "notes"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-22"
+  },
+  {
     "id": "b2b-saas-growth-plg-marketing-hub-reddit-20",
     "title": "r/nocode Visual Development",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-21"
   },
   {
@@ -1024,24 +1043,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "b2b-saas-growth-plg-marketing-hub-discord-21",
-    "title": "Obsidian Members Discord",
-    "platform": "Discord",
-    "category": "Knowledge Management",
-    "memberCount": "95,000+ members",
-    "description": "Official community Discord server for plugin developers, theme creators, and second brain builders.",
-    "joinUrl": "https://discord.gg/obsidian",
-    "tags": [
-      "obsidian",
-      "discord",
-      "plugins",
-      "notes"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "b2b-saas-growth-plg-marketing-hub-telegram-22",
