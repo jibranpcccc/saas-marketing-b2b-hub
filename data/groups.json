@@ -1,5 +1,24 @@
 [
   {
+    "id": "b2b-saas-growth-plg-marketing-hub-reddit-25",
+    "title": "r/science Academic Research",
+    "platform": "Reddit",
+    "category": "Science & Innovation",
+    "memberCount": "32,000,000+ members",
+    "description": "Peer-reviewed scientific publications, breakthroughs in computing, physics, neuroscience, and engineering.",
+    "joinUrl": "https://www.reddit.com/r/science/",
+    "tags": [
+      "science",
+      "research",
+      "innovation",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "b2b-saas-growth-plg-marketing-hub-reddit-24",
     "title": "r/technology World News",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -1100,24 +1119,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "b2b-saas-growth-plg-marketing-hub-reddit-25",
-    "title": "r/science Academic Research",
-    "platform": "Reddit",
-    "category": "Science & Innovation",
-    "memberCount": "32,000,000+ members",
-    "description": "Peer-reviewed scientific publications, breakthroughs in computing, physics, neuroscience, and engineering.",
-    "joinUrl": "https://www.reddit.com/r/science/",
-    "tags": [
-      "science",
-      "research",
-      "innovation",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "b2b-saas-growth-plg-marketing-hub-reddit-26",
